@@ -1,0 +1,2 @@
+# DataStructuresAndAlgorithmsPatternWise
+Solving Questions pattern wise
